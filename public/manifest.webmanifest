@@ -1,0 +1,7 @@
+{
+  "name": "Gol Dillera Matchday",
+  "short_name": "Matchday",
+  "description": "Planillaje, estadísticas e historia deportiva de Gol Dillera F.C.",
+  "start_url": "/", "display": "standalone", "background_color": "#041d38", "theme_color": "#041d38",
+  "icons": [{ "src": "/gol-dillera-app-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
